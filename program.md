@@ -19,7 +19,7 @@ To set up a new experiment, work with the user to:
 1. **Agree on a run tag**: propose a tag based on today's date (e.g. `sep15`). The branch `autoresearch/<tag>` must not already exist — this is a fresh run.
 2. **Create the branch**: `git checkout -b autoresearch/<tag>` from current main.
 3. **Read the in-scope files**: The repo is small. Read these files for full context:
-   - `README.md` — lab context and [Starscream](https://github.com/gouthamk16/starscream) mapping.
+   - `README.md` — project overview, commands, and results.
    - `docs/design.md` — canonical architecture and design (components, requirements, decision log).
    - `lc_act/sim/eval.py` / `lc_act/sim/bench.py` / `lc_act/sim/policy.py` — closed-loop protocol (replan every step, temporal ensembling; bench runs every task of each suite at init states 0..N-1 with LeRobot's per-suite step caps). **Do not modify** the protocol.
    - `lc_act/training/cache.py` / `lc_act/training/data_loader.py` — frame cache, per-task holdout split and sample layout. **Do not modify** the split or sample layout (frozen like Karpathy `prepare.py`); build once with `python -m lc_act.training.cache`.

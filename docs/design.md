@@ -28,7 +28,7 @@ Read sections 1 to 4 for an overview. Read section 5 for the design of one compo
 
 ## 1. Purpose and scope
 
-LC-ACT is a small language-conditioned policy for the Franka Panda arm in LIBERO, a MuJoCo benchmark. It reads two camera images, the robot state and an instruction. It predicts a chunk of 16 relative pose and gripper actions. The policy has 8.0M parameters at inference. The repository is a VLA research lab for the policy slot of [Starscream](https://github.com/gouthamk16/starscream).
+LC-ACT is a small language-conditioned policy for the Franka Panda arm in LIBERO, a MuJoCo benchmark. It reads two camera images, the robot state and an instruction. It predicts a chunk of 16 relative pose and gripper actions. The policy has 8.0M parameters at inference.
 
 The target is MINERVA-9.66M, which scores 97.45% over the four standard LIBERO suites. The current best result is a 4-model ensemble at 97.15% on the same protocol (2,000 rollouts). The project does this on one 8 GB laptop GPU and on Kaggle T4s, with no large vision-language model.
 
@@ -41,7 +41,6 @@ The target is MINERVA-9.66M, which scores 97.45% over the four standard LIBERO s
 
 **Out of scope for the current version:**
 
-- Drone flight, PX4 or any Starscream flight-stack integration.
 - Large VLA models (OpenVLA-OFT 7B, SmolVLA) and generalization at their level.
 - A termination signal. The policy does not predict when a task is done.
 - Real robots.
