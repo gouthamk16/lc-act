@@ -12,6 +12,8 @@ https://github.com/user-attachments/assets/625e6b4f-1673-4be4-ab51-8bfe6b167ec2
 
 ## Architecture
 
+![LC-ACT architecture diagram](assets/architecture.png)
+
 At each step, the policy takes two 128x128 RGB views (workspace and wrist, two adjacent frames each), the 8-D robot state, and a text instruction.
 
 A trainable ResNet-18 cut after `layer3` encodes each camera view into an 8x8 token grid with 2-D sinusoidal positions and a camera ID. Frozen CLIP text turns the instruction into one cached token that modulates each ResNet stage and the visual tokens via FiLM. From those 130 tokens (visual, language, and state), a 256-wide pre-norm transformer (3 encoder layers, 2 decoder layers) predicts a 16-step chunk of 7-D relative pose and gripper actions.
