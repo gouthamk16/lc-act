@@ -12,7 +12,9 @@ https://github.com/user-attachments/assets/625e6b4f-1673-4be4-ab51-8bfe6b167ec2
 
 ## Architecture
 
-![LC-ACT architecture diagram](assets/architecture.png)
+![LC-ACT architecture: (a) forward pass from two cameras, instruction and state to a 16-step action chunk, with training-only heads; (b) FiLM language conditioning; (c) closed-loop temporal ensembling](assets/architecture.png)
+
+*(a) One forward pass at control step t; dashed parts are training-only. (b) FiLM from the instruction, zero-initialized. (c) Closed-loop inference with the ACT temporal ensemble. Editable source: [assets/architecture.svg](assets/architecture.svg).*
 
 At each step, the policy takes two 128x128 RGB views (workspace and wrist, two adjacent frames each), the 8-D robot state, and a text instruction.
 
