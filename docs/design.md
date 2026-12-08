@@ -910,6 +910,7 @@ The other failures are grasp misses on small or flat objects, such as the cream 
 | 2026-11-21 | `bf8ef99` | Change the Kaggle runner and the docs to the new module paths. |
 | 2026-11-21 | — | Add this document. |
 | 2026-11-21 | — | Remove `MODEL.md`. Move its content into this document. |
+| 2026-12-08 | — | Replace the architecture figure in `assets/` with a three-panel figure. Add its SVG source. |
 
 ## 10. Maintenance
 
